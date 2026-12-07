@@ -1,18 +1,42 @@
 # Dependencies
 node_modules/
+.pnpm-store/
 
 # Build output
+dist/
+build/
 frontend/dist/
+.vite/
 
-# Environment / secrets
+# Environment / secrets (keep the example file)
 .env
 .env.*
 !.env.example
+*.pem
 
-# Logs & OS files
+# Logs
+logs/
 *.log
 npm-debug.log*
-.DS_Store
-Thumbs.db
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Uploads / temp files
+uploads/
+tmp/
+*.tmp
+
+# Deployment
+.vercel/
+
+# Editors & OS
 .vscode/
 .idea/
+*.swp
+.DS_Store
+Thumbs.db
